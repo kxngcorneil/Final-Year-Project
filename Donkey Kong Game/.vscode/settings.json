@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "unity-donkey-kong-tutorial-main.slnx"
+    "dotnet.defaultSolution": "Donkey Kong Game.slnx"
 }
