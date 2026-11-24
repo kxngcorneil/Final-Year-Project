@@ -1,5 +1,4 @@
 
-using System.Numerics;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D), typeof(Animator))]
@@ -46,7 +45,7 @@ public class newPlayerAI : MonoBehaviour
 
         float horizontal = aiControlled ? aiHorizontal : Input.GetAxis("Horizontal");
         float vertical = aiControlled ? aiVertical : Input.GetAxis("Vertical");
-        bool jumpPressed = aiController ? aiJump : Input.GetButtonDown("Jump");
+        bool jumpPressed = aiControlled ? aiJump : Input.GetButtonDown("Jump");
 
         rb.linearVelocity = new Vector2(horizontal * moveSpeed, rb.linearVelocity.y);
 
@@ -83,13 +82,13 @@ public class newPlayerAI : MonoBehaviour
 
         if (aiControlled)
         {
-            rb.linearVelocity = Vector2.Zero;
+            rb.linearVelocity = Vector2.zero;
             OnFinished?.Invoke(Objective);
             return;
         }
 
-        if(Objective) GameManage.Instance.LevelComplete();
-        else GameManage.Instance.LevelFailed();
+        if(Objective) GameManager.Instance.LevelComplete();
+        else GameManager.Instance.LevelFailed();
 
 
     }
