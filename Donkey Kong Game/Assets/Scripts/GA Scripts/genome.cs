@@ -1,6 +1,8 @@
-using UnityEngine; 
+/*using UnityEngine; 
 
 [System.Serializable]
+
+//Our gene is a set of values that tells our player what to do in a slice
 public struct Gene
 {
     public int move;
@@ -21,12 +23,21 @@ public class genome
         {
             for (int i = 0; i < length; i++)
             {
-                genes[i].move = Random.Range(-1, 2);
-                genes[i].climb = Random.Range(-1, 2);
-                genes[i].jump = Random.value < 0.1f;
+                genes[i] = RandomGene();
+                
             }
         }
+    }
+
+        public static Gene RandomGene()
+    {
+      Gene g = new Gene();
+    g.move  = Random.Range(-1, 2);
+    g.climb = Random.Range(-1, 2);
+    g.jump  = Random.value < 0.1f;
+    return g;
+    }
 
     
-    }
-}
+ }
+*/

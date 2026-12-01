@@ -73,23 +73,23 @@ public class newPlayerAI : MonoBehaviour
         anim.SetBool(IsRunning, Mathf.Abs(horizontal) > 0.01f);
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+
+ private void OnCollisionEnter2D(Collision2D collision)
+{
+    bool reachedObjective = collision.gameObject.CompareTag("Objective");
+    bool hitObstacle      = collision.gameObject.CompareTag("Obstacle");
+    if (!reachedObjective && !hitObstacle) return;   // ignore floors, walls, ladders
+
+    enabled = false;
+
+    if (aiControlled)
     {
-        bool Objective = collision.gameObject.CompareTag("Objective");
-        bool Obstacle = collision.gameObject.CompareTag("Obstacle");
-
-        enabled = false;
-
-        if (aiControlled)
-        {
-            rb.linearVelocity = Vector2.zero;
-            OnFinished?.Invoke(Objective);
-            return;
-        }
-
-        if(Objective) GameManager.Instance.LevelComplete();
-        else GameManager.Instance.LevelFailed();
-
-
+        rb.linearVelocity = Vector2.zero;
+        OnFinished?.Invoke(reachedObjective);
+        return;
     }
+
+    if (reachedObjective) GameManager.Instance.LevelComplete();
+    else                  GameManager.Instance.LevelFailed();
+}
 }
