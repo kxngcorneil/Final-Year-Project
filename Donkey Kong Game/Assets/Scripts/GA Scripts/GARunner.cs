@@ -1,7 +1,5 @@
 using UnityEngine;
 
-// Plays the role of BestTutorialEver.pde: creates the population and runs the main loop.
-// Goes on an empty "GA" object.
 public class GARunner : MonoBehaviour
 {
     public GameObject dotPrefab;

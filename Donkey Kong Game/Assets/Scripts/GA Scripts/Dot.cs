@@ -32,7 +32,11 @@ public class Dot : MonoBehaviour
     private float baseGravity;
     private float elapsed;
     private float startY;
+
     private float bestY;
+
+    private int ticks;
+    private const int ticksPerStep = 10;
 
     private void Awake()
     {
@@ -54,12 +58,12 @@ public class Dot : MonoBehaviour
     }
 
    
-    private void Update()
+    private void FixedUpdate()
     {
         if (finished || brain == null) return;
 
-        elapsed += Time.deltaTime;
-        brain.step = (int)(elapsed / Brain.StepDuration);
+        brain.step = ticks / ticksPerStep;
+       ticks++;
 
         if (brain.step >= brain.genes.Length)  
         {

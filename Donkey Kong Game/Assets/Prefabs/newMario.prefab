@@ -256,3 +256,12 @@ MonoBehaviour:
   reachedGoal: 0
   isBest: 0
   fitness: 0
+  moveSpeed: 3
+  jumpStrength: 4
+  groundCheck: {fileID: 688745860746201123}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  ladderLayer:
+    serializedVersion: 2
+    m_Bits: 128
