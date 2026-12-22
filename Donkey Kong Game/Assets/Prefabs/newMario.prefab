@@ -44,7 +44,6 @@ GameObject:
   - component: {fileID: 3082491074846921423}
   - component: {fileID: 3839753280987755933}
   - component: {fileID: -5802505350355538420}
-  - component: {fileID: 1820901901115305079}
   - component: {fileID: 4646369295660912874}
   m_Layer: 9
   m_Name: newMario
@@ -214,32 +213,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &1820901901115305079
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7124397040374717805}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2956201c294544e4b9e67a3d85f0e7cc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::newPlayerAI
-  aiControlled: 0
-  aiHorizontal: 0
-  aiVertical: 0
-  aiJump: 0
-  moveSpeed: 3
-  jumpStrength: 4
-  groundCheck: {fileID: 688745860746201123}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  ladderLayer:
-    serializedVersion: 2
-    m_Bits: 128
-  baseGravity: 0
 --- !u!114 &4646369295660912874
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -265,3 +238,7 @@ MonoBehaviour:
   ladderLayer:
     serializedVersion: 2
     m_Bits: 128
+  barrelLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  hitRadius: 0.3

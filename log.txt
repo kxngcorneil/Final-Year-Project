@@ -1,0 +1,241 @@
+2026-12-08 | Population Manage added
+M	Donkey Kong Game/Assets/Prefabs/newMario.prefab
+M	Donkey Kong Game/Assets/Scenes/Level1.unity
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/Dot.cs
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/GARunner.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/GARunner.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Population.cs
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/Population.cs.meta
+A	Donkey Kong Game/Assets/_Recovery.meta
+A	Donkey Kong Game/Assets/_Recovery/0.unity
+A	Donkey Kong Game/Assets/_Recovery/0.unity.meta
+M	Donkey Kong Game/ProjectSettings/Physics2DSettings.asset
+M	Donkey Kong Game/ProjectSettings/TagManager.asset
+
+2026-12-01 | Merge branch 'main' of https://github.com/kxngcorneil/Final-Year-Project
+2026-12-01 | new approach
+M	Donkey Kong Game/Assets/Prefabs/Barrel.prefab
+M	Donkey Kong Game/Assets/Prefabs/newMario.prefab
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Brain.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Brain.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Dot.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Dot.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/GARunner.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Population.cs.meta
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/genome.cs
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayerAI.cs
+A	Donkey Kong Game/Assets/Scripts/PlayerInput.cs
+A	Donkey Kong Game/Assets/Scripts/PlayerInput.cs.meta
+
+2026-12-01 | new approach
+M	Donkey Kong Game/Assets/Prefabs/Barrel.prefab
+M	Donkey Kong Game/Assets/Prefabs/newMario.prefab
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Brain.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Brain.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Dot.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Dot.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/GARunner.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/Population.cs.meta
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/genome.cs
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayerAI.cs
+A	Donkey Kong Game/Assets/Scripts/PlayerInput.cs
+A	Donkey Kong Game/Assets/Scripts/PlayerInput.cs.meta
+
+2026-11-24 | gene.cs added
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/genome.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/genome.cs.meta
+D	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayer.cs.meta
+M	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayerAI.cs
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayerAI.cs.meta
+
+2026-11-18 | Reformatted playerMovement to be controller by AI
+A	Donkey Kong Game/Assets/Scripts/GA Scripts.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayer.cs.meta
+A	Donkey Kong Game/Assets/Scripts/GA Scripts/newPlayerAI.cs
+
+2026-10-25 | Restructured player code
+R100	unity-donkey-kong-tutorial-main/.gitignore	Donkey Kong Game/.gitignore
+R100	unity-donkey-kong-tutorial-main/.vscode/extensions.json	Donkey Kong Game/.vscode/extensions.json
+R100	unity-donkey-kong-tutorial-main/.vscode/launch.json	Donkey Kong Game/.vscode/launch.json
+R095	unity-donkey-kong-tutorial-main/.vscode/settings.json	Donkey Kong Game/.vscode/settings.json
+A	Donkey Kong Game/Assets/Animations.meta
+A	Donkey Kong Game/Assets/Animations/marioClimb.anim
+A	Donkey Kong Game/Assets/Animations/marioClimb.anim.meta
+A	Donkey Kong Game/Assets/Animations/marioController.controller
+A	Donkey Kong Game/Assets/Animations/marioController.controller.meta
+A	Donkey Kong Game/Assets/Animations/marioJump.anim
+A	Donkey Kong Game/Assets/Animations/marioJump.anim.meta
+A	Donkey Kong Game/Assets/Animations/marioRun.anim
+A	Donkey Kong Game/Assets/Animations/marioRun.anim.meta
+A	Donkey Kong Game/Assets/Animations/marioStand.anim
+A	Donkey Kong Game/Assets/Animations/marioStand.anim.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs.meta	Donkey Kong Game/Assets/Prefabs.meta
+R078	unity-donkey-kong-tutorial-main/Assets/Prefabs/Barrel.prefab	Donkey Kong Game/Assets/Prefabs/Barrel.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Barrel.prefab.meta	Donkey Kong Game/Assets/Prefabs/Barrel.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Donkey Kong.prefab	Donkey Kong Game/Assets/Prefabs/Donkey Kong.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Donkey Kong.prefab.meta	Donkey Kong Game/Assets/Prefabs/Donkey Kong.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Ladder.prefab	Donkey Kong Game/Assets/Prefabs/Ladder.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Ladder.prefab.meta	Donkey Kong Game/Assets/Prefabs/Ladder.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Mario.prefab	Donkey Kong Game/Assets/Prefabs/Mario.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Mario.prefab.meta	Donkey Kong Game/Assets/Prefabs/Mario.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Pauline.prefab	Donkey Kong Game/Assets/Prefabs/Pauline.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Pauline.prefab.meta	Donkey Kong Game/Assets/Prefabs/Pauline.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Platform.prefab	Donkey Kong Game/Assets/Prefabs/Platform.prefab
+R100	unity-donkey-kong-tutorial-main/Assets/Prefabs/Platform.prefab.meta	Donkey Kong Game/Assets/Prefabs/Platform.prefab.meta
+A	Donkey Kong Game/Assets/Prefabs/newMario.prefab
+A	Donkey Kong Game/Assets/Prefabs/newMario.prefab.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scenes.meta	Donkey Kong Game/Assets/Scenes.meta
+R079	unity-donkey-kong-tutorial-main/Assets/Scenes/Level1.unity	Donkey Kong Game/Assets/Scenes/Level1.unity
+R100	unity-donkey-kong-tutorial-main/Assets/Scenes/Level1.unity.meta	Donkey Kong Game/Assets/Scenes/Level1.unity.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scenes/Level2.unity	Donkey Kong Game/Assets/Scenes/Level2.unity
+R100	unity-donkey-kong-tutorial-main/Assets/Scenes/Level2.unity.meta	Donkey Kong Game/Assets/Scenes/Level2.unity.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts.meta	Donkey Kong Game/Assets/Scripts.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/Barrel.cs	Donkey Kong Game/Assets/Scripts/Barrel.cs
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/Barrel.cs.meta	Donkey Kong Game/Assets/Scripts/Barrel.cs.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/GameManager.cs	Donkey Kong Game/Assets/Scripts/GameManager.cs
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/GameManager.cs.meta	Donkey Kong Game/Assets/Scripts/GameManager.cs.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/Player.cs	Donkey Kong Game/Assets/Scripts/Player.cs
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/Player.cs.meta	Donkey Kong Game/Assets/Scripts/Player.cs.meta
+R055	unity-donkey-kong-tutorial-main/Assets/Scripts/Spawner.cs	Donkey Kong Game/Assets/Scripts/Spawner.cs
+R100	unity-donkey-kong-tutorial-main/Assets/Scripts/Spawner.cs.meta	Donkey Kong Game/Assets/Scripts/Spawner.cs.meta
+A	Donkey Kong Game/Assets/Scripts/newPlayer.cs
+A	Donkey Kong Game/Assets/Scripts/newPlayer.cs.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites.meta	Donkey Kong Game/Assets/Sprites.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Barrel.png	Donkey Kong Game/Assets/Sprites/Barrel.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Barrel.png.meta	Donkey Kong Game/Assets/Sprites/Barrel.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/DonkeyKong.png	Donkey Kong Game/Assets/Sprites/DonkeyKong.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/DonkeyKong.png.meta	Donkey Kong Game/Assets/Sprites/DonkeyKong.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Ladder.png	Donkey Kong Game/Assets/Sprites/Ladder.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Ladder.png.meta	Donkey Kong Game/Assets/Sprites/Ladder.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Climb.png	Donkey Kong Game/Assets/Sprites/Mario_Climb.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Climb.png.meta	Donkey Kong Game/Assets/Sprites/Mario_Climb.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run1.png	Donkey Kong Game/Assets/Sprites/Mario_Run1.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run1.png.meta	Donkey Kong Game/Assets/Sprites/Mario_Run1.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run2.png	Donkey Kong Game/Assets/Sprites/Mario_Run2.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run2.png.meta	Donkey Kong Game/Assets/Sprites/Mario_Run2.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run3.png	Donkey Kong Game/Assets/Sprites/Mario_Run3.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run3.png.meta	Donkey Kong Game/Assets/Sprites/Mario_Run3.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Platform.png	Donkey Kong Game/Assets/Sprites/Platform.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Platform.png.meta	Donkey Kong Game/Assets/Sprites/Platform.png.meta
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Princess.png	Donkey Kong Game/Assets/Sprites/Princess.png
+R100	unity-donkey-kong-tutorial-main/Assets/Sprites/Princess.png.meta	Donkey Kong Game/Assets/Sprites/Princess.png.meta
+R100	unity-donkey-kong-tutorial-main/unity-donkey-kong-tutorial-main.slnx	Donkey Kong Game/Donkey Kong Game.slnx
+R100	unity-donkey-kong-tutorial-main/Packages/manifest.json	Donkey Kong Game/Packages/manifest.json
+R100	unity-donkey-kong-tutorial-main/Packages/packages-lock.json	Donkey Kong Game/Packages/packages-lock.json
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/AudioManager.asset	Donkey Kong Game/ProjectSettings/AudioManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/ClusterInputManager.asset	Donkey Kong Game/ProjectSettings/ClusterInputManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/DynamicsManager.asset	Donkey Kong Game/ProjectSettings/DynamicsManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/EditorBuildSettings.asset	Donkey Kong Game/ProjectSettings/EditorBuildSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/EditorSettings.asset	Donkey Kong Game/ProjectSettings/EditorSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/GraphicsSettings.asset	Donkey Kong Game/ProjectSettings/GraphicsSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/InputManager.asset	Donkey Kong Game/ProjectSettings/InputManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/MemorySettings.asset	Donkey Kong Game/ProjectSettings/MemorySettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/MultiplayerManager.asset	Donkey Kong Game/ProjectSettings/MultiplayerManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/NavMeshAreas.asset	Donkey Kong Game/ProjectSettings/NavMeshAreas.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/NetworkManager.asset	Donkey Kong Game/ProjectSettings/NetworkManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/PackageManagerSettings.asset	Donkey Kong Game/ProjectSettings/PackageManagerSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/Physics2DSettings.asset	Donkey Kong Game/ProjectSettings/Physics2DSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/PresetManager.asset	Donkey Kong Game/ProjectSettings/PresetManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/ProjectSettings.asset	Donkey Kong Game/ProjectSettings/ProjectSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/ProjectVersion.txt	Donkey Kong Game/ProjectSettings/ProjectVersion.txt
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/QualitySettings.asset	Donkey Kong Game/ProjectSettings/QualitySettings.asset
+A	Donkey Kong Game/ProjectSettings/SceneTemplateSettings.json
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/TagManager.asset	Donkey Kong Game/ProjectSettings/TagManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/TimeManager.asset	Donkey Kong Game/ProjectSettings/TimeManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/TimelineSettings.asset	Donkey Kong Game/ProjectSettings/TimelineSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/UnityConnectSettings.asset	Donkey Kong Game/ProjectSettings/UnityConnectSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/VFXManager.asset	Donkey Kong Game/ProjectSettings/VFXManager.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/VersionControlSettings.asset	Donkey Kong Game/ProjectSettings/VersionControlSettings.asset
+R100	unity-donkey-kong-tutorial-main/ProjectSettings/XRSettings.asset	Donkey Kong Game/ProjectSettings/XRSettings.asset
+R100	unity-donkey-kong-tutorial-main/README.md	Donkey Kong Game/README.md
+A	Donkey Kong Game/unity-donkey-kong-tutorial-main.slnx
+A	Proposal/Ethics Declaration.pdf
+A	Proposal/Final_Year_Project_Proposal (1).zip
+A	Proposal/Final_Year_Project_Proposal.zip
+A	Proposal/Final_Year_Project_Proposal_Final_Version.pdf
+A	Proposal/mermaid-diagram.png
+
+2026-10-10 | Initial Push
+A	unity-donkey-kong-tutorial-main.zip
+A	unity-donkey-kong-tutorial-main/.gitignore
+A	unity-donkey-kong-tutorial-main/.vscode/extensions.json
+A	unity-donkey-kong-tutorial-main/.vscode/launch.json
+A	unity-donkey-kong-tutorial-main/.vscode/settings.json
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Barrel.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Barrel.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Donkey Kong.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Donkey Kong.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Ladder.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Ladder.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Mario.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Mario.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Pauline.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Pauline.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Platform.prefab
+A	unity-donkey-kong-tutorial-main/Assets/Prefabs/Platform.prefab.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scenes.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scenes/Level1.unity
+A	unity-donkey-kong-tutorial-main/Assets/Scenes/Level1.unity.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scenes/Level2.unity
+A	unity-donkey-kong-tutorial-main/Assets/Scenes/Level2.unity.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scripts.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Barrel.cs
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Barrel.cs.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/GameManager.cs
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/GameManager.cs.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Player.cs
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Player.cs.meta
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Spawner.cs
+A	unity-donkey-kong-tutorial-main/Assets/Scripts/Spawner.cs.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Barrel.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Barrel.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/DonkeyKong.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/DonkeyKong.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Ladder.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Ladder.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Climb.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Climb.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run1.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run1.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run2.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run2.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run3.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Mario_Run3.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Platform.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Platform.png.meta
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Princess.png
+A	unity-donkey-kong-tutorial-main/Assets/Sprites/Princess.png.meta
+A	unity-donkey-kong-tutorial-main/Packages/manifest.json
+A	unity-donkey-kong-tutorial-main/Packages/packages-lock.json
+A	unity-donkey-kong-tutorial-main/ProjectSettings/AudioManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/ClusterInputManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/DynamicsManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/EditorBuildSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/EditorSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/GraphicsSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/InputManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/MemorySettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/MultiplayerManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/NavMeshAreas.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/NetworkManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/PackageManagerSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/Physics2DSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/PresetManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/ProjectSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/ProjectVersion.txt
+A	unity-donkey-kong-tutorial-main/ProjectSettings/QualitySettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/TagManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/TimeManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/TimelineSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/UnityConnectSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/VFXManager.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/VersionControlSettings.asset
+A	unity-donkey-kong-tutorial-main/ProjectSettings/XRSettings.asset
+A	unity-donkey-kong-tutorial-main/README.md
+A	unity-donkey-kong-tutorial-main/unity-donkey-kong-tutorial-main.slnx
+
+2026-10-06 | Initial commit
+A	.gitattributes
+A	.gitignore

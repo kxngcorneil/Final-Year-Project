@@ -694,6 +694,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &526715209 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1019850078211712401, guid: f362c8a7a47a0514bbece4e56a1af20a, type: 3}
+  m_PrefabInstance: {fileID: 1019850079351067984}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &763704375 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4798185301025301281, guid: 4088507fcccc38c4fae18cca34b0c1d8, type: 3}
@@ -1943,6 +1948,7 @@ MonoBehaviour:
   gen: 1
   bestFitness: 0
   fitnessSum: 0
+  objective: {fileID: 526715209}
   timeScale: 6.94
 --- !u!4 &2028456829
 Transform:

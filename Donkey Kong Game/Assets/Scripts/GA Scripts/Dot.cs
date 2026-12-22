@@ -9,6 +9,8 @@ public class Dot : MonoBehaviour
     private static readonly int Jump = Animator.StringToHash("Jump");
 
     public Brain brain;
+    public float finishTime;
+    public float progress {get {return bestY - startY;}}
 
     public bool dead = false;
     public bool reachedGoal = false;
@@ -24,6 +26,8 @@ public class Dot : MonoBehaviour
     public Transform groundCheck;
     public LayerMask groundLayer;
     public LayerMask ladderLayer;
+    public LayerMask barrelLayer;
+     public float hitRadius = 0.3f;
 
     private Rigidbody2D rb;
     private Animator anim;
@@ -34,6 +38,9 @@ public class Dot : MonoBehaviour
     private float startY;
 
     private float bestY;
+    private Transform objective; 
+    private float startDistance; 
+    private float bestDistance; 
 
     private int ticks;
     private const int ticksPerStep = 10;
@@ -47,14 +54,26 @@ public class Dot : MonoBehaviour
     }
 
     
-    public void Init(Brain b, bool best)
+    public void Init(Brain b, bool best, Transform goal)
     {
         brain = b;
         isBest = best;
+        objective = goal;
 
         if (isBest) sprite.color = new Color(0.5f, 1f, 0.5f);
 
         startY = bestY = transform.position.y;
+
+        if (objective != null)
+        {
+            startDistance = bestDistance = Vector2.Distance(transform.position, objective.position);
+        }
+        else
+        {
+            // No goal reference: keep distance-based fitness neutral instead of throwing.
+            startDistance = 0f;
+            bestDistance = 0f;
+        }
     }
 
    
@@ -71,9 +90,21 @@ public class Dot : MonoBehaviour
             return;
         }
 
+           if (Physics2D.OverlapCircle(transform.position, hitRadius, barrelLayer))
+       {
+           Die();
+           return;
+     }
+
         Move(brain.genes[brain.step]);
 
         if (transform.position.y > bestY) bestY = transform.position.y;
+
+        if (objective != null)
+        {
+            float distance = Vector2.Distance(transform.position, objective.position);
+            if (distance < bestDistance) bestDistance = distance;
+        }
     }
 
 
@@ -116,6 +147,7 @@ public class Dot : MonoBehaviour
         if (collision.gameObject.CompareTag("Objective"))
         {
             reachedGoal = true;
+            finishTime = ticks * Time.fixedDeltaTime;
             Freeze();
         }
         else if (collision.gameObject.CompareTag("Obstacle"))
@@ -144,7 +176,8 @@ public class Dot : MonoBehaviour
         else
         {
             float climbed = Mathf.Max(0f, bestY - startY);
-            fitness = 1f + climbed * climbed;
+            float closer = Mathf.Max(0f, startDistance - bestDistance);
+            fitness = 1f + climbed * climbed + closer * closer;
         }
     }
 

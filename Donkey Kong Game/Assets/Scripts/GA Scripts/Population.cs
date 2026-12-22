@@ -4,8 +4,11 @@ using UnityEngine;
 public class Population : MonoBehaviour
 {
     public Dot dotPrefab;
+    public Spawner barrelSpawner;
+    private CSVLogger csv;
     public Transform spawnPoint;
     public int size = 100;
+    public int eliteCount = 5; 
     public int brainSize = 500;
     public float mutationRate = 0.01f;
 
@@ -13,6 +16,7 @@ public class Population : MonoBehaviour
     public int gen = 1;
     public float bestFitness;
     public float fitnessSum;
+    public Transform objective;
 
     private Dot[] dots;
 
@@ -29,6 +33,7 @@ public float timeScale = 1f;
 
          
         }
+        csv = new CSVLogger("GA", size, brainSize, mutationRate, barrelSpawner);
            SpawnDots(brains);
 
     }
@@ -60,7 +65,7 @@ public float timeScale = 1f;
         {
             dots[i] = Instantiate(dotPrefab, spawnPoint.position, Quaternion.identity);
 
-            dots[i].Init(brains[i], i==0 && gen > 1);
+            dots[i].Init(brains[i], i==0 && gen > 1, objective);
         }
     }
 
@@ -115,28 +120,50 @@ public float timeScale = 1f;
                 finishers++;
                 
             }
+            LogGeneration(finishers);
              Debug.Log("Gen " + gen + " | best fitness " + bestFitness + " | reached goal " + finishers + "/" + size);
              Brain[] next = new Brain[size];
 
-             next[0] = best.GimmeBaby();
-             for(int i = 1; i < size; i++)
+           System.Array.Sort(dots, (a, b) => b.fitness.CompareTo(a.fitness));
+           for(int i = 0; i < eliteCount; i++)
+        {
+            next[i] = dots[i].GimmeBaby();
+        }
+        for(int i = eliteCount; i < size; i++)
         {
             next[i] = SelectParent().GimmeBaby();
         }
 
-        for(int i = 1; i < size; i++)
+        for(int i = eliteCount; i < size; i++)
         {
             next[i].Mutate(mutationRate);
-
-            
         }
 
-        gen++;
+               gen++;
         SpawnDots(next);
+        }
+
+ 
 
 
 
+    
+
+    private void LogGeneration(int finishers)
+    {
+        float bestProgress = 0f; 
+        float bestTime = float.NaN;
+
+        foreach(Dot d in dots)
+        {
+            if(d.progress > bestProgress) bestProgress = d.progress;
+            if(d.reachedGoal && (float.IsNaN(bestTime)|| d.finishTime < bestTime))
+            bestTime = d.finishTime;
+    }
+    csv.Log(gen, finishers, bestFitness, fitnessSum, bestProgress, bestTime);
+
+
+        }
     }
 
-}
 

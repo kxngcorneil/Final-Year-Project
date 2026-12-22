@@ -4,6 +4,7 @@ public class GARunner : MonoBehaviour
 {
     public GameObject dotPrefab;
     public Transform spawnPoint;
+    public Transform objective; 
 
     public int populationSize = 100;
     public int brainSize = 300;
